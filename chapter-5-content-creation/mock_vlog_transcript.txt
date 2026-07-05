@@ -1,0 +1,5 @@
+0:00 [Music] Hello and welcome back to my dev log.
+0:03 Today we are building ManojGArc, an open-source developer dashboard.
+0:07 We'll link Figma MCP for styles, Notion for drafts, and analyze visitor logs.
+0:12 Let's check out our new TUI tool called Antigravity CLI.
+0:15 It runs inside a sandbox, giving us full control of terminal scripts.

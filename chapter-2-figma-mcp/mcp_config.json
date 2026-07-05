@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "figma": {
+      "command": "node",
+      "args": ["figma-mcp-server/index.js"],
+      "env": {
+        "FIGMA_ACCESS_TOKEN": "YOUR_PERSONAL_ACCESS_TOKEN"
+      },
+      "settings": {
+        "fileId": "FIGMA_DESIGN_FILE_ID",
+        "nodeIds": ["0:1", "12:144"]
+      }
+    }
+  }
+}

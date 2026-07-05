@@ -1,0 +1,10 @@
+timestamp,ip_address,page_path,referrer,user_agent,country
+2026-07-04T10:00:00Z,192.168.1.10,/home,direct,Mozilla/5.0,US
+2026-07-04T10:01:00Z,192.168.1.11,/projects,github.com,Chrome/120.0,US
+2026-07-04T10:01:00Z,192.168.1.11,/projects,github.com,Chrome/120.0,US
+2026-07-04T10:02:00Z,192.168.1.12,/blog/antigravity-cli,google.com,Safari/17.0,UK
+2026-07-04T10:03:00Z,192.168.1.13,/home,direct,Firefox/121.0,CA
+2026-07-04T10:03:00Z,192.168.1.13,/home,direct,Firefox/121.0,CA
+2026-07-04T10:04:00Z,192.168.1.14,/projects/devpulse,github.com,Chrome/120.0,DE
+2026-07-04T10:05:00Z,192.168.1.15,/blog/mcp-standard,news.ycombinator.com,Chrome/120.0,IN
+2026-07-04T10:06:00Z,192.168.1.16,/home,linkedin.com,Safari/17.0,IN
